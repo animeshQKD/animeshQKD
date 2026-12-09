@@ -27,4 +27,4 @@ Python · LangGraph · smolagents · LlamaIndex · RAG · LLM fine-tuning (SFT, 
 
 ### Find me
 
-[Hugging Face](https://huggingface.co/animesh1986) · animesh.iitm09@gmail.com
+[Hugging Face](https://huggingface.co/animeshQKD) · animesh.iitm09@gmail.com
