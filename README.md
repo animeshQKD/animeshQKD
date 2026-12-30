@@ -1,6 +1,6 @@
 # Animesh Sinha Roy
 
-Applied AI engineer: LLM agents, RAG and evaluation. Remote from Bengaluru, India.
+AI agent developer: LLM agents, RAG and evaluation. Remote from Bengaluru, India.
 Physicist (PhD 2018) and Senior Postdoctoral Research Fellow at the Raman Research Institute.
 
 Between November and December 2026 I built and published the six apps below. Each is a free
